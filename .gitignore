@@ -1,0 +1,9 @@
+usuarios.db
+usuarios.xlsx
+~$usuarios.xlsx
+__pycache__/
+*.pyc
+.venv/
+env/
+.DS_Store
+Thumbs.db

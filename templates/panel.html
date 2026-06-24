@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel privado</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+        }
+
+        .contenedor {
+            max-width: 700px;
+            margin: 70px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 0 18px rgba(0,0,0,0.12);
+        }
+
+        h1 {
+            color: #1f4e78;
+            text-align: center;
+        }
+
+        .tarjeta {
+            background: #eef4fa;
+            padding: 18px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 1px solid #c8d8e6;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 20px;
+            background: #b00020;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        a:hover {
+            background: #7a0016;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>Panel privado</h1>
+
+        <div class="tarjeta">
+            <p><strong>ID:</strong> {{ usuario[0] }}</p>
+            <p><strong>Nombre:</strong> {{ usuario[1] }}</p>
+            <p><strong>Correo:</strong> {{ usuario[2] }}</p>
+            <p><strong>Fecha de registro:</strong> {{ usuario[3] }}</p>
+        </div>
+
+        <p>
+            Esta página solo se puede ver si el usuario inició sesión correctamente.
+        </p>
+
+        <a href="/logout">Cerrar sesión</a>
+    </div>
+</body>
+</html>
